@@ -18,5 +18,14 @@
     "titleBar.inactiveBackground": "#ff204e99",
     "titleBar.inactiveForeground": "#e7e7e799"
   },
-  "peacock.color": "#FF204E"
+  "peacock.color": "#FF204E",
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
